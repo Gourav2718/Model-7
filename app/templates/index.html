@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bitcoin Forecast Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Manrope:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css" />
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+<body>
+  <div id="root"></div>
+  <script>
+    window.__INITIAL_STATE__ = {
+      last_history_date: "{{ last_history_date }}",
+      default_start: "{{ default_start }}",
+      default_end: "{{ default_end }}"
+    };
+  </script>
+  <script type="text/babel" src="/static/react/components/Header.jsx"></script>
+  <script type="text/babel" src="/static/react/components/AuthModal.jsx"></script>
+  <script type="text/babel" src="/static/react/components/NewsSection.jsx"></script>
+  <script type="text/babel" src="/static/react/components/Footer.jsx"></script>
+  <script type="text/babel" src="/static/react/App.jsx"></script>
+  <script type="text/babel" src="/static/react/main.jsx"></script>
+</body>
+</html>
